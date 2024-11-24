@@ -3,4 +3,4 @@ The pose of your character this frame, received from sampling various animations
 
 # Methods:
 ### <sub>SAPPose</sub> blend(<sub>SAPPose other, float weight</sub>)
-    Combines this SAPPose with other by the weight value, then returns the result
+- Combines this SAPPose with other by the weight value, then returns the result
