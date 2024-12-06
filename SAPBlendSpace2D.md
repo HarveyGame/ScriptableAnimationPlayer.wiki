@@ -1,5 +1,9 @@
-# SAPBlendSpace2DRadial
-A 2 Dimensional blend space for animations, made of rings of SAPBlendSpace1D's, place animations on the 2D plane and blend between them
+# SAPBlendSpace2D
+A 2 Dimensional blend space for animations, place animations on the 2D plane and blend between them. Works by creating triangles and blending between them (Just like Godot's Animation Tree 2D blend space)
+
+# Starting:
+### <sub>SAPBlendSpace2D</sub> get_blend_space2D ()
+- returns a SAPBlendSpace2D object to then add points to and sample
 
 # Methods:
 ### <sub>SAPPose</sub> sample (<sub>Vector2 position, double delta</sub>)
